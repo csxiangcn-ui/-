@@ -1,6 +1,6 @@
 {
   "_comment": "3D模型网站比赛数据 - 自动抓取更新。status: ongoing|upcoming|judging|ended",
-  "last_update": "2026-12-09 08:21",
+  "last_update": "2026-12-09 20:11",
   "contests": [
     {
       "name": "Halloween Party: 3D Design Contest 🎃",
@@ -59,51 +59,6 @@
       "site": "makerworld-intl"
     },
     {
-      "name": "航空装备模型设计大赛",
-      "desc": "本次大赛以航空航天装备为主题，邀请各位创作者通过3D设计来描绘属于自己的苍穹图景。你可以复刻世界各国经典的航空航天装备，重现战斗机的凌厉线条、运载火箭的磅礴气势与空间站的精密构造。你也可以打破现实的边界，大胆构想未来飞行器、星际探索装备，甚至是只存在于想象中的空天科技。忠于经典，亦可超越想象。",
-      "start": "2026-11-28",
-      "end": "2026-12-31",
-      "status": "ongoing",
-      "url": "https://m.crealitycloud.cn/contest/Aerospace-Equipment",
-      "site": "creality-cn"
-    },
-    {
-      "name": "创想三维×松能 灵感来了模型设计大赛",
-      "desc": "上传你的灵感支架模型，赢SPARKX i8、SPARKX i7、松能显示器支架、耗材礼包~",
-      "start": "2026-12-02",
-      "end": "2026-12-31",
-      "status": "ongoing",
-      "url": "https://m.crealitycloud.cn/contest/Humanmotion-Inspiration",
-      "site": "creality-cn"
-    },
-    {
-      "name": "2026 Christmas Design Contest",
-      "desc": "Bring the magic of Christmas and New Year to life with your creativity! Design festive models inspired by the holiday season and share them with the Creality Cloud community.",
-      "start": "2026-11-15",
-      "end": "2027-01-07",
-      "status": "ongoing",
-      "url": "https://www.crealitycloud.com/contest/2026Christmas",
-      "site": "creality-intl"
-    },
-    {
-      "name": "Creative Trash Can Design Contest",
-      "desc": "For this contest, we're looking for creative trash can designs that combine eye-catching aesthetics with clever functionality.",
-      "start": "2026-11-22",
-      "end": "2026-12-27",
-      "status": "ongoing",
-      "url": "https://www.crealitycloud.com/contest/Creative-Trash-Can",
-      "site": "creality-intl"
-    },
-    {
-      "name": "Party Game Design Contest",
-      "desc": "Design a 3D-printable party game that brings people together. Your game could be the highlight of a family game night, birthday party, holiday gathering, or weekend hangout. Keep it fun, easy to play, and worth playing again!",
-      "start": "2026-12-04",
-      "end": "2027-01-10",
-      "status": "ongoing",
-      "url": "https://www.crealitycloud.com/contest/Party-Game",
-      "site": "creality-intl"
-    },
-    {
       "name": "2026 圣诞节设计大赛",
       "desc": "",
       "start": "2026-11-06",
@@ -138,24 +93,6 @@
       "status": "ongoing",
       "url": "https://www.makeronline.com/zh/contest/%E5%8F%91%E5%8A%A8%E6%9C%BA%E4%B8%8E%E5%8A%A8%E5%8A%9B%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E5%A4%A7%E8%B5%9B/211.html",
       "site": "makeronline"
-    },
-    {
-      "name": "A Season of Colorful Creations",
-      "desc": "Christmas & New Year 3D Model Contest",
-      "start": "2026-11-10",
-      "end": "2026-12-16",
-      "status": "ongoing",
-      "url": "https://space.snapmaker.com/zh/contest/detail?id=6",
-      "site": "snapmaker"
-    },
-    {
-      "name": "桌搭设计大赛",
-      "desc": "桌面有序设计有型 · 桌搭主题开启投稿",
-      "start": "2026-11-16",
-      "end": "2026-12-22",
-      "status": "ongoing",
-      "url": "https://space.snapmaker.cn/zh/contest/detail?id=2",
-      "site": "snapmaker-cn"
     },
     {
       "name": "不倒翁模型设计竞赛",
@@ -210,6 +147,69 @@
       "status": "ongoing",
       "url": "https://model.jlc-3dp.cn/raceDetail?id=3b9ef914f8874407b06fa6cec65cda5c",
       "site": "jlc"
+    },
+    {
+      "name": "航空装备模型设计大赛",
+      "desc": "本次大赛以航空航天装备为主题，邀请各位创作者通过3D设计来描绘属于自己的苍穹图景。你可以复刻世界各国经典的航空航天装备，重现战斗机的凌厉线条、运载火箭的磅礴气势与空间站的精密构造。你也可以打破现实的边界，大胆构想未来飞行器、星际探索装备，甚至是只存在于想象中的空天科技。忠于经典，亦可超越想象。",
+      "start": "2026-11-28",
+      "end": "2026-12-31",
+      "status": "ongoing",
+      "url": "https://m.crealitycloud.cn/contest/Aerospace-Equipment",
+      "site": "creality-cn"
+    },
+    {
+      "name": "创想三维×松能 灵感来了模型设计大赛",
+      "desc": "上传你的灵感支架模型，赢SPARKX i8、SPARKX i7、松能显示器支架、耗材礼包~",
+      "start": "2026-12-02",
+      "end": "2026-12-31",
+      "status": "ongoing",
+      "url": "https://m.crealitycloud.cn/contest/Humanmotion-Inspiration",
+      "site": "creality-cn"
+    },
+    {
+      "name": "2026 Christmas Design Contest",
+      "desc": "Bring the magic of Christmas and New Year to life with your creativity! Design festive models inspired by the holiday season and share them with the Creality Cloud community.",
+      "start": "2026-11-15",
+      "end": "2027-01-07",
+      "status": "ongoing",
+      "url": "https://www.crealitycloud.com/contest/2026Christmas",
+      "site": "creality-intl"
+    },
+    {
+      "name": "Creative Trash Can Design Contest",
+      "desc": "For this contest, we're looking for creative trash can designs that combine eye-catching aesthetics with clever functionality.",
+      "start": "2026-11-22",
+      "end": "2026-12-27",
+      "status": "ongoing",
+      "url": "https://www.crealitycloud.com/contest/Creative-Trash-Can",
+      "site": "creality-intl"
+    },
+    {
+      "name": "Party Game Design Contest",
+      "desc": "Design a 3D-printable party game that brings people together. Your game could be the highlight of a family game night, birthday party, holiday gathering, or weekend hangout. Keep it fun, easy to play, and worth playing again!",
+      "start": "2026-12-04",
+      "end": "2027-01-10",
+      "status": "ongoing",
+      "url": "https://www.crealitycloud.com/contest/Party-Game",
+      "site": "creality-intl"
+    },
+    {
+      "name": "A Season of Colorful Creations",
+      "desc": "Christmas & New Year 3D Model Contest",
+      "start": "2026-11-10",
+      "end": "2026-12-16",
+      "status": "ongoing",
+      "url": "https://space.snapmaker.com/zh/contest/detail?id=6",
+      "site": "snapmaker"
+    },
+    {
+      "name": "桌搭设计大赛",
+      "desc": "桌面有序设计有型 · 桌搭主题开启投稿",
+      "start": "2026-11-16",
+      "end": "2026-12-22",
+      "status": "ongoing",
+      "url": "https://space.snapmaker.cn/zh/contest/detail?id=2",
+      "site": "snapmaker-cn"
     },
     {
       "name": "Inspired by Animals",
