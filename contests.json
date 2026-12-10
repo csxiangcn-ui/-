@@ -1,6 +1,6 @@
 {
   "_comment": "3D模型网站比赛数据 - 自动抓取更新。status: ongoing|upcoming|judging|ended",
-  "last_update": "2026-12-09 20:11",
+  "last_update": "2026-12-10 08:09",
   "contests": [
     {
       "name": "Halloween Party: 3D Design Contest 🎃",
@@ -21,132 +21,6 @@
       "miniStatus": "in_progress",
       "competitionId": 41,
       "site": "joykings3d"
-    },
-    {
-      "name": "Printmas 2026 Design Contest",
-      "desc": "",
-      "start": "2026-11-12",
-      "end": "2026-12-11",
-      "status": "ongoing",
-      "url": "https://makerworld.com/zh/contests/173",
-      "site": "makerworld-intl"
-    },
-    {
-      "name": "Hosted By Creator: @Hodorious - Cyberbrick Truck Attachments",
-      "desc": "",
-      "start": "2026-11-19",
-      "end": "2026-12-20",
-      "status": "ongoing",
-      "url": "https://makerworld.com/zh/contests/174",
-      "site": "makerworld-intl"
-    },
-    {
-      "name": "Hosted By Creators: @petesquared23 × @makewithmiles × @PhilMakesStuff_ Jigs Design Challenge",
-      "desc": "",
-      "start": "2026-12-03",
-      "end": "2027-01-11",
-      "status": "ongoing",
-      "url": "https://makerworld.com/zh/contests/176",
-      "site": "makerworld-intl"
-    },
-    {
-      "name": "Master Challenge: Maker Watch",
-      "desc": "",
-      "start": "2026-11-26",
-      "end": "2027-01-10",
-      "status": "ongoing",
-      "url": "https://makerworld.com/zh/contests/175",
-      "site": "makerworld-intl"
-    },
-    {
-      "name": "2026 圣诞节设计大赛",
-      "desc": "",
-      "start": "2026-11-06",
-      "end": "2026-12-30",
-      "status": "ongoing",
-      "url": "https://www.makeronline.com/zh/contest/2026-%E5%9C%A3%E8%AF%9E%E8%8A%82%E8%AE%BE%E8%AE%A1%E5%A4%A7%E8%B5%9B/208.html",
-      "site": "makeronline"
-    },
-    {
-      "name": "乐器创意设计大赛",
-      "desc": "",
-      "start": "2026-11-13",
-      "end": "2026-12-10",
-      "status": "ongoing",
-      "url": "https://www.makeronline.com/zh/contest/%E4%B9%90%E5%99%A8%E5%88%9B%E6%84%8F%E8%AE%BE%E8%AE%A1%E5%A4%A7%E8%B5%9B/209.html",
-      "site": "makeronline"
-    },
-    {
-      "name": "时钟及计时工具设计大赛",
-      "desc": "",
-      "start": "2026-11-20",
-      "end": "2026-12-17",
-      "status": "ongoing",
-      "url": "https://www.makeronline.com/zh/contest/%E6%97%B6%E9%92%9F%E5%8F%8A%E8%AE%A1%E6%97%B6%E5%B7%A5%E5%85%B7%E8%AE%BE%E8%AE%A1%E5%A4%A7%E8%B5%9B/210.html",
-      "site": "makeronline"
-    },
-    {
-      "name": "发动机与动力机械设计大赛",
-      "desc": "",
-      "start": "2026-12-04",
-      "end": "2027-01-07",
-      "status": "ongoing",
-      "url": "https://www.makeronline.com/zh/contest/%E5%8F%91%E5%8A%A8%E6%9C%BA%E4%B8%8E%E5%8A%A8%E5%8A%9B%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E5%A4%A7%E8%B5%9B/211.html",
-      "site": "makeronline"
-    },
-    {
-      "name": "不倒翁模型设计竞赛",
-      "desc": "",
-      "start": "2026-11-13",
-      "end": "2026-12-13",
-      "status": "ongoing",
-      "url": "https://makerworld.com.cn/zh/contests/97",
-      "site": "makerworld-cn"
-    },
-    {
-      "name": "动物世界之猛兽王国模型设计竞赛",
-      "desc": "",
-      "start": "2026-11-19",
-      "end": "2026-12-20",
-      "status": "ongoing",
-      "url": "https://makerworld.com.cn/zh/contests/99",
-      "site": "makerworld-cn"
-    },
-    {
-      "name": "创作者挑战赛：@TOP的遥控玩具 开造新鼠标设计竞赛",
-      "desc": "",
-      "start": "2026-11-26",
-      "end": "2027-01-10",
-      "status": "ongoing",
-      "url": "https://makerworld.com.cn/zh/contests/100",
-      "site": "makerworld-cn"
-    },
-    {
-      "name": "公益挑战赛：拓竹 MakerWorld x pidan 猫咪友好模型设计竞赛",
-      "desc": "",
-      "start": "2026-11-30",
-      "end": "2027-01-05",
-      "status": "ongoing",
-      "url": "https://makerworld.com.cn/zh/contests/101",
-      "site": "makerworld-cn"
-    },
-    {
-      "name": "创作者挑战赛：@冷鱼-COOL FISH STUDIO 原创机甲设计竞赛",
-      "desc": "",
-      "start": "2026-12-07",
-      "end": "2027-01-12",
-      "status": "ongoing",
-      "url": "https://makerworld.com.cn/zh/contests/98",
-      "site": "makerworld-cn"
-    },
-    {
-      "name": "圣诞奇妙造物季|3D打印模型设计赛",
-      "desc": "鸡公煲~鸡公煲~经过我的胃~",
-      "start": "2026-12-07",
-      "end": "2027-01-05",
-      "status": "ongoing",
-      "url": "https://model.jlc-3dp.cn/raceDetail?id=3b9ef914f8874407b06fa6cec65cda5c",
-      "site": "jlc"
     },
     {
       "name": "航空装备模型设计大赛",
@@ -194,6 +68,42 @@
       "site": "creality-intl"
     },
     {
+      "name": "2026 圣诞节设计大赛",
+      "desc": "",
+      "start": "2026-11-06",
+      "end": "2026-12-30",
+      "status": "ongoing",
+      "url": "https://www.makeronline.com/zh/contest/2026-%E5%9C%A3%E8%AF%9E%E8%8A%82%E8%AE%BE%E8%AE%A1%E5%A4%A7%E8%B5%9B/208.html",
+      "site": "makeronline"
+    },
+    {
+      "name": "乐器创意设计大赛",
+      "desc": "",
+      "start": "2026-11-13",
+      "end": "2026-12-10",
+      "status": "ongoing",
+      "url": "https://www.makeronline.com/zh/contest/%E4%B9%90%E5%99%A8%E5%88%9B%E6%84%8F%E8%AE%BE%E8%AE%A1%E5%A4%A7%E8%B5%9B/209.html",
+      "site": "makeronline"
+    },
+    {
+      "name": "时钟及计时工具设计大赛",
+      "desc": "",
+      "start": "2026-11-20",
+      "end": "2026-12-24",
+      "status": "ongoing",
+      "url": "https://www.makeronline.com/zh/contest/%E6%97%B6%E9%92%9F%E5%8F%8A%E8%AE%A1%E6%97%B6%E5%B7%A5%E5%85%B7%E8%AE%BE%E8%AE%A1%E5%A4%A7%E8%B5%9B/210.html",
+      "site": "makeronline"
+    },
+    {
+      "name": "发动机与动力机械设计大赛",
+      "desc": "",
+      "start": "2026-12-04",
+      "end": "2027-01-07",
+      "status": "ongoing",
+      "url": "https://www.makeronline.com/zh/contest/%E5%8F%91%E5%8A%A8%E6%9C%BA%E4%B8%8E%E5%8A%A8%E5%8A%9B%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E5%A4%A7%E8%B5%9B/211.html",
+      "site": "makeronline"
+    },
+    {
       "name": "A Season of Colorful Creations",
       "desc": "Christmas & New Year 3D Model Contest",
       "start": "2026-11-10",
@@ -210,6 +120,96 @@
       "status": "ongoing",
       "url": "https://space.snapmaker.cn/zh/contest/detail?id=2",
       "site": "snapmaker-cn"
+    },
+    {
+      "name": "不倒翁模型设计竞赛",
+      "desc": "",
+      "start": "2026-11-13",
+      "end": "2026-12-13",
+      "status": "ongoing",
+      "url": "https://makerworld.com.cn/zh/contests/97",
+      "site": "makerworld-cn"
+    },
+    {
+      "name": "动物世界之猛兽王国模型设计竞赛",
+      "desc": "",
+      "start": "2026-11-19",
+      "end": "2026-12-20",
+      "status": "ongoing",
+      "url": "https://makerworld.com.cn/zh/contests/99",
+      "site": "makerworld-cn"
+    },
+    {
+      "name": "创作者挑战赛：@TOP的遥控玩具 开造新鼠标设计竞赛",
+      "desc": "",
+      "start": "2026-11-26",
+      "end": "2027-01-10",
+      "status": "ongoing",
+      "url": "https://makerworld.com.cn/zh/contests/100",
+      "site": "makerworld-cn"
+    },
+    {
+      "name": "公益挑战赛：拓竹 MakerWorld x pidan 猫咪友好模型设计竞赛",
+      "desc": "",
+      "start": "2026-11-30",
+      "end": "2027-01-05",
+      "status": "ongoing",
+      "url": "https://makerworld.com.cn/zh/contests/101",
+      "site": "makerworld-cn"
+    },
+    {
+      "name": "创作者挑战赛：@冷鱼-COOL FISH STUDIO 原创机甲设计竞赛",
+      "desc": "",
+      "start": "2026-12-07",
+      "end": "2027-01-12",
+      "status": "ongoing",
+      "url": "https://makerworld.com.cn/zh/contests/98",
+      "site": "makerworld-cn"
+    },
+    {
+      "name": "Printmas 2026 Design Contest",
+      "desc": "",
+      "start": "2026-11-12",
+      "end": "2026-12-11",
+      "status": "ongoing",
+      "url": "https://makerworld.com/zh/contests/173",
+      "site": "makerworld-intl"
+    },
+    {
+      "name": "Hosted By Creator: @Hodorious - Cyberbrick Truck Attachments",
+      "desc": "",
+      "start": "2026-11-19",
+      "end": "2026-12-20",
+      "status": "ongoing",
+      "url": "https://makerworld.com/zh/contests/174",
+      "site": "makerworld-intl"
+    },
+    {
+      "name": "Hosted By Creators: @petesquared23 × @makewithmiles × @PhilMakesStuff_ Jigs Design Challenge",
+      "desc": "",
+      "start": "2026-12-03",
+      "end": "2027-01-11",
+      "status": "ongoing",
+      "url": "https://makerworld.com/zh/contests/176",
+      "site": "makerworld-intl"
+    },
+    {
+      "name": "Master Challenge: Maker Watch",
+      "desc": "",
+      "start": "2026-11-26",
+      "end": "2027-01-10",
+      "status": "ongoing",
+      "url": "https://makerworld.com/zh/contests/175",
+      "site": "makerworld-intl"
+    },
+    {
+      "name": "圣诞奇妙造物季|3D打印模型设计赛",
+      "desc": "鸡公煲~鸡公煲~经过我的胃~",
+      "start": "2026-12-07",
+      "end": "2027-01-05",
+      "status": "ongoing",
+      "url": "https://model.jlc-3dp.cn/raceDetail?id=3b9ef914f8874407b06fa6cec65cda5c",
+      "site": "jlc"
     },
     {
       "name": "Inspired by Animals",
